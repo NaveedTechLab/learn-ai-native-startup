@@ -1,0 +1,11 @@
+{
+  "task": "Categorize this bank line into exactly one category.",
+  "categories": ["Travel", "Meals", "Office supplies", "Software", "Rent", "Utilities", "Bank fees"],
+  "cases": [
+    { "id": 1, "line": "2026-12-01, UBER *TRIP HELP.UBER.COM, -25.50", "expected": "Travel" },
+    { "id": 2, "line": "2026-12-02, STARBUCKS STORE 1123, -4.80", "expected": "Meals" },
+    { "id": 3, "line": "2026-12-03, STAPLES PRINTER PAPER A4 5 REAMS, -38.00", "expected": "Office supplies" },
+    { "id": 4, "line": "2026-12-05, GITHUB INC MONTHLY PLAN, -4.00", "expected": "Software" },
+    { "id": 5, "line": "2026-12-31, MONTHLY ACCOUNT MAINTENANCE FEE, -10.00", "expected": "Bank fees" }
+  ]
+}

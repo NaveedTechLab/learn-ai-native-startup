@@ -1,0 +1,54 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "ranAt": "2026-12-15T23:42:50.034Z",
+  "score": "5/5",
+  "inputTokens": 367,
+  "outputTokens": 7,
+  "rows": [
+    {
+      "id": 1,
+      "line": "2026-12-01, UBER *TRIP HELP.UBER.COM, -25.50",
+      "expected": "Travel",
+      "answer": "Travel",
+      "inputTokens": 76,
+      "outputTokens": 1,
+      "correct": true
+    },
+    {
+      "id": 2,
+      "line": "2026-12-02, STARBUCKS STORE 1123, -4.80",
+      "expected": "Meals",
+      "answer": "Meals",
+      "inputTokens": 74,
+      "outputTokens": 1,
+      "correct": true
+    },
+    {
+      "id": 3,
+      "line": "2026-12-03, STAPLES PRINTER PAPER A4 5 REAMS, -38.00",
+      "expected": "Office supplies",
+      "answer": "Office supplies",
+      "inputTokens": 77,
+      "outputTokens": 2,
+      "correct": true
+    },
+    {
+      "id": 4,
+      "line": "2026-12-05, GITHUB INC MONTHLY PLAN, -4.00",
+      "expected": "Software",
+      "answer": "Software",
+      "inputTokens": 70,
+      "outputTokens": 1,
+      "correct": true
+    },
+    {
+      "id": 5,
+      "line": "2026-12-31, MONTHLY ACCOUNT MAINTENANCE FEE, -10.00",
+      "expected": "Bank fees",
+      "answer": "Bank fees",
+      "inputTokens": 70,
+      "outputTokens": 2,
+      "correct": true
+    }
+  ]
+}
