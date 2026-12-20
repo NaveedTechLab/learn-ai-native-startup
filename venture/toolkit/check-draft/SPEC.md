@@ -22,7 +22,7 @@ It returns `{ fit, problems }`. `fit` is true or false. Each problem has a `code
 2. **`too_long`**: more than 3,000 characters, LinkedIn's limit for a post ([LinkedIn help](https://www.linkedin.com/help/linkedin/answer/86780)). We count with JavaScript's `length`, where most emojis count as 2, because we haven't confirmed how LinkedIn counts them.
 3. **`placeholder`**: text left to be filled in: anything inside `[ ]` or `{{ }}`.
 4. **`avoided_word`**: a word or phrase from `rules.avoid`, in capitals or not, as a whole word only. `found` is written as it is in `rules.avoid`.
-5. **`unsupported_number`**: a number written in digits that appears in none of `rules.facts`. `1,000` and `1000` are the same number. `40%` and `40` are not.
+5. **`unsupported_number`**: a number written in digits that appears in none of `rules.facts`. `1,000` and `1000` are the same number, and so are `40%`, `40 %` and `40 percent`. `40%` and `40` are not.
 
 Any problem makes `fit` false. For `unsupported_number` this is the founder's decision (20 December 2026): stop the draft, don't send it on with a warning. The price we accept: harmless numbers, such as "3 tips" or a list that starts "1.", are stopped too.
 
@@ -41,7 +41,19 @@ Any problem makes `fit` false. For `unsupported_number` this is the founder's de
 | 9 | **Awkward:** "3 tips for clinics", with no fact about 3 | `unsupported_number`: stopped, by the founder's decision |
 | 10 | A placeholder and an avoided word, twice | both problems, once each |
 
+Added after the review of the first version of the code ([REVIEW.md](REVIEW.md)):
+
+| # | Draft | Result |
+| --- | --- | --- |
+| 11 | **Awkward:** "40 percent of patients" when the fact says "40 clinics" | `unsupported_number`: the same as 40% |
+| 12 | A placeholder that runs over two lines | `placeholder` |
+| 13 | "10,000" and "10000" in one draft | one problem, not two |
+| 14 | A blank entry in the avoid list | ignored |
+| 15 | A huge draft of 100,000 brackets | an answer in under a second |
+
 ## What it does not catch
 
 - False claims with no digits, such as "calls go straight to voicemail" (from step 2's real run) or "half of patients".
+- Numbers in other scripts, and units: "5k" and "$5" both pass if a fact says "5 clinics".
+- An avoided word written differently: "don’t" with a curly apostrophe when the list says "don't", or "game-changer" for "game changer".
 - A supported number used for the wrong thing: "40 awards" passes if a fact says "40 clinics".

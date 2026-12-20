@@ -48,7 +48,7 @@ _Rough is fine today: step 7 screens this choice with eight tests._
 
 ### 3. Branch, commit and push in GitHub Desktop
 
-**Result:**
+**Result: PASS** (filled in on 20 December 2026, during step 3, after checking the fork). The `step-00: readiness check` commit (`9e79dca`) and the `step-00-done` tag are on my fork on GitHub. Claude can't commit or push, so I made both.
 
 ### 4. Deploy a Worker that reads a Neon table
 

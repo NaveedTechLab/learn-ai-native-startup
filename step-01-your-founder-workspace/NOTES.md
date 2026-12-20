@@ -26,6 +26,8 @@ Created `venture/CLAUDE.md` (the company, the rules, how you work with me), `ven
 
 **Weakest part of the brief:** context. It says what the five automations are built on, but not what work they do, so the bio can't give one concrete example without guessing.
 
+Every grade is out of 10. The latest round: Clear 9.5/10, Specific 8.5/10, Honest 9.5/10.
+
 | Round | Clear | Specific | Honest | What changed |
 | --- | --- | --- | --- | --- |
 | 1 | 8.5: good structure, but never says what the automations do | 8: real numbers (5 systems, 123 properties, 44 projects), no example of the work | 8.5: "OpenAI Agents SDK" and "daily" went past the source; "small businesses live in chat" stated as fact | First draft |
@@ -33,7 +35,7 @@ Created `venture/CLAUDE.md` (the company, the rules, how you work with me), `ven
 | 3 | 9.5: role and expert split into two lines; plainer wording | 8 | 9.5 | Clarity edits only |
 | 4 (PostAI version) | 9.5: says who it is for and what it does | 8.5: names the live app, two returning users and how one founder works today; still no example of what my day-job automations do | 9.5: says the users are classmates, the belief is untested and nobody has paid | Rewritten for PostAI; added the founder example |
 
-**To reach 9.5 on Specific:** I add one sentence on what one of my production automations actually does, in my own words.
+**To reach 9.5 on Specific:** I add one sentence on what one of my production automations actually does. Done on 20 December 2026, during step 3: at my request my co-founder wrote it from my project's own description.
 
 ## Meeting my co-founder
 
@@ -92,7 +94,9 @@ My co-founder checked LinkedIn's own pages on 20 December 2026. This is a readin
 
 **Score: 11/11** (19 December 2026). Domains of misses: none (all eleven are Domain 1).
 
-Practice: 1 B, 2 D, 3 A, 4 C D, 5 A, 6 B, 7 C, 8 B, 9 C, 10 D, 11 A
+Practice: 11 of 11 (no misses)
+
+Answers: 1 B, 2 D, 3 A, 4 C D, 5 A, 6 B, 7 C, 8 B, 9 C, 10 D, 11 A
 
 _How:_ one question at a time in Claude Code. I chose each answer before seeing the verdict and the explanation.
 

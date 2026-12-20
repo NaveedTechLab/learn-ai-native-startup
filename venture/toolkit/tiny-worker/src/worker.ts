@@ -3,7 +3,7 @@ import { usageOf, type CallModel, type Message } from "./model.ts";
 import { runTool } from "./tool.ts";
 
 // The caps. Our code enforces them; the model can't argue with them. (See venture/docs/decision-log.md.)
-export const CAPS = { maxTurns: 5, maxCostUsd: 0.05 };
+export const CAPS = { maxTurns: 3, maxCostUsd: 0.05 };
 
 export type TraceCall = {
   call: number;

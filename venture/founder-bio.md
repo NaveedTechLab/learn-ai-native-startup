@@ -6,7 +6,7 @@
 
 ## What I do today
 
-I am a full-stack developer who builds AI automation and agent systems, working remotely from Pakistan. Since April 2026 I have worked as a forward-deployed AI automation engineer for a U.S. field-services company. There I built and run five production automation systems on Slack and Google Workspace, and a live operations dashboard. They support more than eight field technicians across 123 properties in two U.S. regions.
+I am a full-stack developer who builds AI automation and agent systems, working remotely from Pakistan. Since April 2026 I have worked as a forward-deployed AI automation engineer for a U.S. field-services company. There I built and run five production automation systems on Slack and Google Workspace, and a live operations dashboard. They support more than eight field technicians across 123 properties in two U.S. regions. One of them, for example, checks every weekday morning which technicians had special service visits, compares that with the forms they sent in, messages anyone whose form is missing and emails the office a summary.
 
 I also run NaveedTechLab, a small digital agency I started in 2025, which has delivered work for two local businesses, and I take freelance full-stack projects.
 

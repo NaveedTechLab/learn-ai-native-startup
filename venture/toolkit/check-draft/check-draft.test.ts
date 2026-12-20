@@ -71,3 +71,40 @@ it("case 10: lists every problem, each one once", () => {
     ],
   });
 });
+
+// Added after the review (see REVIEW.md): the ten tests above passed while each of these failed.
+it("case 11: treats '40 percent' and '40 %' as '40%'", () => {
+  const facts = ["Serves 40 clinics"];
+  for (const found of ["40 percent", "40 per cent", "40 %"]) {
+    expect(checkDraft(`${found} of patients hang up.`, rules({ facts }))).toEqual({
+      fit: false,
+      problems: [{ code: "unsupported_number", found }],
+    });
+  }
+  expect(checkDraft("40 percent of patients book online.", rules({ facts: ["40% of patients book online"] }))).toEqual(clean);
+});
+
+it("case 12: finds a placeholder that runs over two lines", () => {
+  expect(checkDraft("Hi {{first\nname}}.", rules())).toEqual({
+    fit: false,
+    problems: [{ code: "placeholder", found: "{{first\nname}}" }],
+  });
+});
+
+it("case 13: lists 10,000 and 10000 as one problem", () => {
+  expect(checkDraft("10,000 fans. Yes, 10000 fans.", rules())).toEqual({
+    fit: false,
+    problems: [{ code: "unsupported_number", found: "10,000" }],
+  });
+});
+
+it("case 14: ignores a blank entry in the avoid list", () => {
+  expect(checkDraft("Book online, any time.", rules({ avoid: ["", " "] }))).toEqual(clean);
+});
+
+it("case 15: checks a huge draft in under a second", () => {
+  const started = Date.now();
+  expect(checkDraft("[".repeat(100_000), rules()).fit).toBe(false);
+  expect(checkDraft("{{".repeat(50_000), rules()).fit).toBe(false);
+  expect(Date.now() - started).toBeLessThan(1000);
+}, 60_000);

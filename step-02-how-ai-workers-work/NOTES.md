@@ -27,6 +27,8 @@ Total: about $0.0004, or 0.04 cents. Input grew from 147 to 233 tokens because t
 
 **What is weak in the draft:** it says calls go "straight to voicemail" and many patients "simply hang up" as if these were known facts, although the worker was told to use only facts it was given. An instruction didn't prevent that, so a person has to check every draft.
 
+**Changed on 20 December 2026, during step 3:** I set the cap to 3 calls (decision log). The run above was made under the old cap of 5.
+
 ## Tests
 
 - All six pass with the key removed from the environment.
