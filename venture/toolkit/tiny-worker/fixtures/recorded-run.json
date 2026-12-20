@@ -1,0 +1,75 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "task": "Write a LinkedIn post of at most 120 words for Cedar Lane Software. Topic: why small clinics lose patients when booking is only by phone.",
+  "answers": [
+    {
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "functionCall": {
+                  "name": "lookupBrandVoice",
+                  "args": {
+                    "business": "Cedar Lane Software"
+                  },
+                  "id": "call_14485107785793871921"
+                },
+                "thoughtSignature": "EqMBCqABAVjVB3uEVVYey+tUsoiBhvIrLtEgVXM8EjrZz6uUD0s9YrCzcjSrCHI2RgtNttyOBfTOhA8tfhhLTRwW0+4oz4cy/2x1LJLZoP+pKLWSvW2zgJt9QKlg7Ci6QEFixCgMqpp7mFQ/dCBK+59W2rBAcXH0+onc0ebtAvVVCzZQIsGmQfM+rQZpX4B3atQj8u3R5LgIIjTB7kfI8qy9z1xrlw=="
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "index": 0,
+          "finishMessage": "Model generated function call(s)."
+        }
+      ],
+      "usageMetadata": {
+        "promptTokenCount": 147,
+        "candidatesTokenCount": 18,
+        "totalTokenCount": 165,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 147
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.5-flash-lite",
+      "responseId": "dxona5mjDIedkdUP7s-5uQc"
+    },
+    {
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "When a small clinic relies solely on phone booking, patients hit roadblocks. \n\nCalls go straight to voicemail during busy hours. Patients with tight schedules cannot wait on hold to book an appointment. Many simply hang up and look for a clinic that makes the process straightforward. \n\nModern patients expect to schedule care online at their convenience, whether that is early morning or late at night. \n\nOffering a simple online booking option keeps your schedule full and stops potential patients from walking away to a competitor.",
+                "thoughtSignature": "EqMBCqABAVjVB3uz70i+K//0ztHAg022XuzZBIH7WdkhfLsvHlvKUY/I3g3PIXPJ94hMpq3WjUnm+k726pCn9BOFZeCBot47zNxlB+R4pS060RG0YKXQM3AJJEIf0PmPCIaZaW7C4CtkMKESdmB5OVDa6zEngiE2GQgE3trCnuWcJEyLz26aQ5njrbpSlnSTRDRo5rZXP+0IgNy7hbuJVi4T3mcdDw=="
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "index": 0
+        }
+      ],
+      "usageMetadata": {
+        "promptTokenCount": 233,
+        "candidatesTokenCount": 99,
+        "totalTokenCount": 332,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 233
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.5-flash-lite",
+      "responseId": "eBona63WG4KgvdIPqbueoAM"
+    }
+  ]
+}
