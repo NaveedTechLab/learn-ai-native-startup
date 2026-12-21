@@ -1,0 +1,8 @@
+# Copy to .dev.vars (git-ignored). scripts/setup-roles.mjs fills in the last two.
+# Never commit real values.
+# SETUP ONLY: Neon's neondb_owner. It has BYPASSRLS, so never use it in the Worker or the tests.
+ADMIN_DATABASE_URL=postgresql://neondb_owner:<password>@<host>/neondb?sslmode=require
+# TESTS AND MIGRATIONS ONLY, never deployed: the table owner, toolkit_owner (NOBYPASSRLS).
+OWNER_DATABASE_URL=postgresql://toolkit_owner:<password>@<host>/neondb?sslmode=require
+# The Worker's own role, toolkit_worker (NOBYPASSRLS). Deployed as a Worker secret.
+DATABASE_URL=postgresql://toolkit_worker:<password>@<host>/neondb?sslmode=require
